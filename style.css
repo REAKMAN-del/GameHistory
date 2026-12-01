@@ -1,0 +1,326 @@
+/* style.css */
+
+/* Сброс базовых стилей */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Переменные для цветов (чтобы потом было легко менять дизайн) */
+:root {
+    --bg-color: #121212; /* Темный фон */
+    --text-color: #f4f4f4; /* Светлый текст */
+    --accent-color: #ffcc00; /* Желтый, как Pac-Man */
+    --secondary-bg: #1e1e1e; /* Фон для блоков */
+    --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Общие стили для ссылок */
+a {
+    text-decoration: none;
+    color: var(--text-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* Общие стили для кнопок */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--accent-color);
+    color: #121212;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #121212;
+    transform: scale(1.05); /* Легкое увеличение при наведении */
+}
+
+/* Добавь это в конец твоего style.css */
+
+/* --- Стили шапки --- */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: rgba(18, 18, 18, 0.9);
+    position: sticky; /* Шапка прилипает при прокрутке */
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #333;
+}
+
+.logo h1 {
+    color: var(--accent-color);
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* --- Стили главного баннера --- */
+.hero {
+    /* В качестве фона можно использовать картинку, пока ставим градиент */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.9)), 
+                url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop') no-repeat center center/cover;
+    height: 80vh; /* Баннер занимает 80% высоты экрана */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content h2 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+.hero-content p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+/* --- Общий контейнер для ограничения ширины --- */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Секция О сайте --- */
+.about-section {
+    padding: 80px 0;
+    background-color: var(--bg-color);
+}
+
+.about-section h2, .eras-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--accent-color);
+}
+
+.about-section p {
+    font-size: 1.2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* --- Секция Эпохи --- */
+.eras-section {
+    padding: 80px 0;
+    background-color: var(--secondary-bg);
+}
+
+.eras-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.era-card {
+    background-color: var(--bg-color);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid var(--accent-color);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.era-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.era-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+/* --- Стили подвала --- */
+.site-footer {
+    background-color: #000;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer-content p {
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+}
+
+/* --- Стили для страниц контента (history.html и games.html) --- */
+.page-content {
+    padding: 60px 0;
+    min-height: 80vh; /* Чтобы подвал не прилипал к верху, если текста мало */
+}
+
+.page-title {
+    font-size: 3rem;
+    color: var(--accent-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.page-intro {
+    font-size: 1.2rem;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    color: #ccc;
+}
+
+/* --- Стили для блоков истории --- */
+.history-block {
+    background-color: var(--secondary-bg);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent-color); /* Желтая полоска слева */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); /* Легкая тень */
+}
+
+.history-block h2 {
+    color: var(--text-color);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.history-block p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+/* Выделение текста (жирный и курсив) */
+.history-block strong {
+    color: var(--accent-color);
+}
+
+.history-block em {
+    color: #fff;
+}
+
+/* --- Блок "Итог" --- */
+.history-conclusion {
+    background: linear-gradient(135deg, var(--secondary-bg), #2a2a2a);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 50px;
+    border: 2px solid var(--accent-color);
+}
+
+.history-conclusion h2 {
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+/* --- Стили для страницы Знаковые игры --- */
+.games-grid {
+    display: grid;
+    /* Создаем колонки: минимум 300px, максимум 1fr (растягивается) */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.game-card {
+    background-color: var(--secondary-bg);
+    border-radius: 10px;
+    overflow: hidden; /* Чтобы картинка не вылезала за скругленные углы */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card:hover {
+    transform: translateY(-10px); /* Карточка приподнимается при наведении */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Картинка заполняет блок, не искажаясь */
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.game-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Чтобы все карточки были одинаковой высоты */
+}
+
+.game-info h3 {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.game-year {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #000;
+    font-weight: bold;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 15px;
+    align-self: flex-start; /* Выравниваем плашку по левому краю */
+}
+
+.game-info p {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.5;
+}
