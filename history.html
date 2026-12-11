@@ -3,70 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>История игр - GameHistory</title>
+    <title>История игр — GameHistory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-</head>
+<script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=KJMVowYbu7dE8FUaOKyzGTPB_f5c2x4E1ncFcw57MNevcS4bvi5mXC-CG_WrNk71ld03XpGYXcHJfO-8tvSU4rlouf5ao55MA-7Hf0USRuaOI3c7yp794cqfjDtpoiMAZJkOu0kygrNr9y_unkNWViHvI6ljyhIsz1Yth476NApHotdF6fEYxro1qSLXqOlsDwd43tDr7uuAHh87oOlJVb_esRBpcXzr25sGVUp6DcwcaO1I2Z1YlQOCj5abVq5uqQgNgmEwsdVpyP-Px60OfqIyHPW4mxN91lFLJSZbPNCCnSG08br9Vks1QsW64gqRkfjC6OLxVWpwOWLKpJXG4Dec-8AfzeDyZW4FDpB_UDw9XsMjCeljcCUeWvxjOYLzVjmiW3OeMZTXaselv4r65gETCJjFdY1G3ha7pt71UhLG2ad9FJ5Ew6QoQxCGq-Pauys5a_w6Jn8itHRtilS_xMfLNJZUYV3Y-lJS0AtMpKKF7eYbrAH8CgtWX_Y9YsFLGE52lNQECWANKG5gn01ila7xJAolx1jRIzFaD5jHnUxidYmpeSpZY2xUQ_uCLpENCJOgYDNwqxEvCPny03cEZxB8gjrNj1vVFDD97ff4drUJwm-wXT3-7w0jhC3VUSvWs4YhSgV-rY_4UBEsvqD45K0GBYx3n8aq1got6G5Hf7YnYFtkBi2QX2MmvZG3Mh2HrRwwTM9jErR0yq2R29oevBcgh9KlKTYy8NVWtIeSeSOyIFF95VHPJmDEySzh5WqFITMnZtv24tChlrXto4ul_-ocDBowlPvaIEn-iKJLJaB1zNPkQ5h7BNOTjtKoZBTjAj1kD43kNfjbWDQLdwnzE3BIDoRWoEVUd7oKVRyLwEVnZWnFczafZZdiKc_eaX1P8mQMpJcyYGBctxxX4vTBO_6uEu2KskpVJ3DaF8aB6U8Ml3cTygCdzpJ-cI420jU3jWV6ntTNfwU16x14lIPaDlVo7WSRzoD0OMPEgkIMmKMm7Azy_oBmFCdIvV26erdBD4EX1AhDYPnwSdTJasczC6biJrqsIcbE1oR23RENbDJ2pJwq2bkIyOik_qf0nuakRtSsxajUlePRf1t7yAD7bCEV9iPijAUw_xGRI4KuS_IxFcUV3Pg7OrJdhSKp_dgfgylnUWNe9w5Y7N2zWqPTdsZFHtFSA7G19nOg0JPFqpPvPBbTKccnUAJbpv729jPlfwKdB152PqMZ3JuSpiEg5AKpV9vr_dYNnHJlAgpvWWn40ozTxhst46CgMEwwfyN9mkwA7hevXt49b9lFXiA32QGQfONYiGZFgPcXFeiz5kLzam1yR-NDpFGjyjb0ax3kJMbwTYKOIe48qP-xb3eNoFY6rnlSvBZWq1XFLA9eWFJsO5CWuc6VTLMQy6QeXySKb9SJ-dL6QFQ7M2DZ13JKKNIT4JE0FhPg42vojyEL-ymPIua0s6SmtS6bWydBqRQ1JnlgLvLyJiKO_DjmPnAicPtvQ6g6pNhOuf9T-eyZvl1VsEyjXie_mQ6CLZkaGVTDq1R_PxDtS_egjrFCISDqpoDFWKKRe3xt7AaDpvf3V-pd_fVccd5ziCKKuvyZusN-DeDWtrLt5_5O6ETvwnvwAogwizO-wN-uzXDP57K4sMl_QXYhNugHygzdO8iG2qvLU5TMe8MGnlSJRsp3lBxAhP2SFVac77e7jikjCOAtLjfP-8gaRFOTIlP0pklmSmVd" nonce="06ae84626980afff89e52b9e8e0fd776" charset="UTF-8"></script></head>
 <body>
 
-    <!-- ШАПКА САЙТА (такая же, как на главной) -->
+    <!-- ШАПКА (такая же на всех страницах; aria-current отмечает текущую) -->
     <header class="site-header">
-        <div class="logo">
-            <h1>GameHistory</h1>
-        </div>
+        <a class="logo" href="index.html">GameHistory</a>
         <nav class="main-nav">
             <ul>
                 <li><a href="index.html">Главная</a></li>
-                <li><a href="history.html">История игр</a></li>
+                <li><a href="history.html" aria-current="page">История игр</a></li>
                 <li><a href="games.html">Знаковые игры</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- ОСНОВНОЙ КОНТЕНТ СТРАНИЦЫ -->
     <main class="page-content">
         <div class="container">
             <h1 class="page-title">История компьютерных игр</h1>
             <p class="page-intro">Добро пожаловать в путешествие по десятилетиям! Узнайте, как видеоигры прошли путь от простых точек на экране до огромных миров с глубоким сюжетом и потрясающей графикой.</p>
 
+            <!-- Быстрые ссылки. href="#y1970" ведёт к элементу с id="y1970" ниже -->
+            <nav class="decade-nav" aria-label="Периоды истории">
+                <a href="#y1970">1970-е</a>
+                <a href="#y1980">1980-е</a>
+                <a href="#y1990">1990-е</a>
+                <a href="#y2000">2000-е</a>
+                <a href="#y2010">2010-е — 2020-е</a>
+            </nav>
+
             <!-- 1970-е -->
-            <section class="history-block">
-                <h2>1970-е годы – Зарождение индустрии</h2>
-                <p>В это десятилетие появились первые коммерческие аркадные автоматы. Игра <strong>Pong</strong> (1972 год) стала настоящим прорывом, доказав, что электронные развлечения могут быть массовыми. В это же время начали появляться первые домашние консоли.</p>
+            <section class="history-block" id="y1970">
+                <h2>Зарождение индустрии</h2>
+                <span class="years">1970–1979</span>
+                <p>Видеоигры выходят из университетских лабораторий в бары, торговые центры и квартиры. Аркадные автоматы доказали, что за игру люди готовы платить монетами, а значит, на играх можно строить бизнес.</p>
+                <ul>
+                    <li><strong>1971</strong> — Computer Space, первый коммерческий аркадный автомат.</li>
+                    <li><strong>1972</strong> — <strong>Pong</strong> от Atari: «теннис» из двух палочек и квадрата становится хитом. В том же году выходит Magnavox Odyssey — первая домашняя консоль.</li>
+                    <li><strong>1977</strong> — Atari 2600. Игры продавались на сменных картриджах, поэтому одна приставка могла запускать разные игры.</li>
+                    <li><strong>1978</strong> — Space Invaders: аркадный хит, который сделал игры по-настоящему массовыми.</li>
+                </ul>
+                <p class="fact"><strong>Интересный факт:</strong> в Pong нет «картинок» в современном понимании — только белые прямоугольники на чёрном фоне.</p>
             </section>
 
             <!-- 1980-е -->
-            <section class="history-block">
-                <h2>1980-е годы – Золотой век аркад</h2>
-                <p>Аркадные залы достигают пика популярности. Именно в 1980 году выходит легендарный <strong>Pac-Man</strong>, созданный Тору Иватани из Namco. Как сказано в твоем документе: <em>«Кусочек пиццы вдохновил его на создание персонажа»</em>. Домашние консоли, такие как Nintendo Entertainment System (NES), начинают захватывать рынок.</p>
+            <section class="history-block" id="y1980">
+                <h2>Золотой век аркад</h2>
+                <span class="years">1980–1989</span>
+                <p>Аркадные залы достигают пика популярности, а на домашний рынок выходит Nintendo. Появляются герои, которых узнают даже те, кто никогда не играл.</p>
+                <ul>
+                    <li><strong>1980</strong> — <strong>Pac-Man</strong> от Namco, создатель — Тору Иватани. По легенде, форму героя ему подсказала пицца с вырезанным кусочком.</li>
+                    <li><strong>1981</strong> — Donkey Kong. В ней впервые появился будущий Марио, тогда его называли просто Jumpman.</li>
+                    <li><strong>1983</strong> — кризис игрового рынка в США: слишком много слабых игр и приставок, продажи резко упали. В Японии выходит Famicom от Nintendo.</li>
+                    <li><strong>1984</strong> — <strong>Tetris</strong>. Её придумал программист Алексей Пажитнов в Москве.</li>
+                    <li><strong>1985</strong> — Nintendo NES выходит в США вместе с <strong>Super Mario Bros.</strong> и помогает рынку восстановиться.</li>
+                    <li><strong>1989</strong> — Game Boy, портативная консоль, в комплекте с Tetris.</li>
+                </ul>
+                <p class="fact"><strong>Интересный факт:</strong> Tetris стал мировым хитом именно на Game Boy, хотя придуман был за несколько лет до этого.</p>
             </section>
 
             <!-- 1990-е -->
-            <section class="history-block">
-                <h2>1990-е годы – Эра 3D</h2>
-                <p>Технологический скачок. Появление 3D-графики изменило все. Игры вроде <strong>Doom</strong> и <strong>Quake</strong> задали стандарты для шутеров от первого лица. На сцену выходят CD-диски, а вместе с ними — игры с озвучкой и видеороликами.</p>
+            <section class="history-block" id="y1990">
+                <h2>Эра 3D</h2>
+                <span class="years">1990–1999</span>
+                <p>Компьютеры и консоли становятся мощнее, и графика переходит от плоских картинок к трёхмерным мирам. На сцену выходят CD-диски: на них помещалось гораздо больше данных, чем на картриджах, поэтому в играх появились озвучка, музыка и видеоролики.</p>
+                <ul>
+                    <li><strong>1991</strong> — Sonic the Hedgehog. Sega и Nintendo начинают «войну консолей».</li>
+                    <li><strong>1992–1993</strong> — Wolfenstein 3D и <strong>Doom</strong> закладывают основы шутеров от первого лица.</li>
+                    <li><strong>1994</strong> — первая PlayStation от Sony (в Японии). Компания приходит на рынок консолей и быстро становится одним из лидеров.</li>
+                    <li><strong>1996</strong> — Super Mario 64 и <strong>Quake</strong>: полноценное 3D на консоли и на компьютере. Тогда же выходит Tomb Raider.</li>
+                    <li><strong>1998</strong> — Half-Life: сюжет рассказывается прямо во время игры, без отдельных роликов.</li>
+                </ul>
+                <p class="fact"><strong>Интересный факт:</strong> первый эпизод Doom распространялся бесплатно (shareware), и игроки свободно копировали его друг другу.</p>
             </section>
 
             <!-- 2000-е -->
-            <section class="history-block">
-                <h2>2000-е годы – Развитие онлайн-игр</h2>
-                <p>Интернет становится доступным, и игры выходят в сеть. Массовые многопользовательские онлайн-игры (MMORPG), такие как <strong>World of Warcraft</strong>, объединяют миллионы игроков по всему миру. Появляются первые цифровые магазины игр.</p>
+            <section class="history-block" id="y2000">
+                <h2>Развитие онлайн-игр</h2>
+                <span class="years">2000–2009</span>
+                <p>Интернет становится доступным, и игры выходят в сеть. Игроки со всего мира соревнуются и сотрудничают друг с другом, а игры начинают покупать и скачивать без похода в магазин.</p>
+                <ul>
+                    <li><strong>2000</strong> — PlayStation 2, консоль, проданная тиражом более 150 миллионов штук. В этом же году выходит The Sims.</li>
+                    <li><strong>2001</strong> — Grand Theft Auto III показывает, каким может быть большой открытый 3D-мир. Появляются Xbox и Halo.</li>
+                    <li><strong>2002</strong> — Xbox Live: онлайн-игра становится обычным делом и для консолей.</li>
+                    <li><strong>2003</strong> — запуск Steam, который позже станет крупнейшим магазином игр для компьютеров.</li>
+                    <li><strong>2004</strong> — <strong>World of Warcraft</strong> объединяет миллионы игроков в одном мире.</li>
+                    <li><strong>2006</strong> — Nintendo Wii: управление движением руки привлекает тех, кто раньше не играл.</li>
+                    <li><strong>2007–2008</strong> — iPhone и App Store: игры появляются в кармане у каждого.</li>
+                </ul>
+                <p class="fact"><strong>Интересный факт:</strong> на пике у World of Warcraft было более 10 миллионов платных подписчиков.</p>
             </section>
 
             <!-- 2010-е – 2020-е -->
-            <section class="history-block">
-                <h2>2010-е – 2020-е годы – Современность</h2>
-                <p>Эра фотореалистичной графики, виртуальной реальности (VR) и облачного гейминга. Инди-игры (независимые проекты) переживают бум. Кроссплатформенность позволяет играть с друзьями с разных устройств. Игры становятся полноценной киноиндустрией.</p>
+            <section class="history-block" id="y2010">
+                <h2>Современность</h2>
+                <span class="years">2010–2020-е</span>
+                <p>Эра фотореалистичной графики, виртуальной реальности и облачного гейминга. Независимые проекты (инди-игры) переживают бум, а игры по бюджетам и популярности сравниваются с кино.</p>
+                <ul>
+                    <li><strong>2011</strong> — полная версия <strong>Minecraft</strong>, а также Skyrim и Dark Souls.</li>
+                    <li><strong>2013</strong> — PlayStation 4 и Xbox One.</li>
+                    <li><strong>2015</strong> — <strong>The Witcher 3</strong> становится эталоном больших RPG.</li>
+                    <li><strong>2016</strong> — Pokémon GO выводит людей на улицы, а Oculus Rift и HTC Vive приносят VR в дома.</li>
+                    <li><strong>2017</strong> — Nintendo Switch: консоль, которую можно взять с собой. Бум Fortnite и PUBG, жанр «королевская битва».</li>
+                    <li><strong>2020-е</strong> — PS5 и Xbox Series X с трассировкой лучей, облачные сервисы, киберспорт, инди-хиты вроде Stardew Valley и Hades. Кроссплатформенность позволяет играть с друзьями на разных устройствах.</li>
+                </ul>
+                <p class="fact"><strong>Интересный факт:</strong> Minecraft продана тиражом более 300 миллионов копий — это самая продаваемая игра в мире.</p>
             </section>
 
             <!-- ИТОГ -->
             <section class="history-conclusion">
                 <h2>Итог</h2>
-                <p>От простых пикселей до сложнейших виртуальных вселенных — история игр продолжает писаться прямо сейчас. Каждое десятилетие приносило что-то новое, и мы с нетерпением ждем, что будет дальше.</p>
+                <p>От простых пикселей до сложнейших виртуальных вселенных — история игр продолжает писаться прямо сейчас. Каждое десятилетие приносило что-то новое, и мы с нетерпением ждём, что будет дальше.</p>
+                <p style="margin-top:20px"><a class="btn" href="games.html">Посмотреть знаковые игры</a></p>
             </section>
         </div>
     </main>
 
-    <!-- ПОДВАЛ САЙТА (такой же, как на главной) -->
     <footer class="site-footer">
         <div class="footer-content">
             <p>&copy; 2026 GameHistory. Учебный проект.</p>
