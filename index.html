@@ -1,68 +1,107 @@
 <!DOCTYPE html>
 <html lang="ru">
+<!-- HTML — это "скелет": он говорит, ЧТО на странице (заголовок, текст, ссылка).
+     Как это выглядит — решает style.css. -->
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameHistory - История компьютерных игр</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <!-- head — служебная часть: её не видно на странице -->
+    <meta charset="UTF-8"> <!-- чтобы русские буквы не превращались в кракозябры -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- нормальный вид на телефоне -->
+    <title>GameHistory — История компьютерных игр</title> <!-- текст на вкладке браузера -->
+    <!-- Шрифты из Google Fonts (нужен интернет; без него включится запасной шрифт) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> <!-- подключаем "одежду" -->
+<script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=F_fXR3xxbAu3rTtAq3NBaMJivv8gs-4oTSHpaPpUTTqRsSAGNotaRvmkbZb6zgP-CoiR7D5uws2vQK7tBY7vDss_0LKs9JR06Y66w13fjog0mrvuKmqYHr6pVUPs2An0XP4zRFksOQyuq-hJoKW5gGqMOmI7-VaAd5yLmXlyV-VwicnTJCj-xrP7SIt4VWuXPbXNYK3E-nf5I1bKdFELlKXtPQHUsEjB7CSxnyCTJy6CxAdxgTFCYhyvgIXmwbiLZMcUK2AleiMG-2H4l3vUkJMRRwNNiif9hM8dIbBXBjkjqH429Ya14pwL9M7UCEsryEfEJQUZSRaPgsvTonSRuSg8phTUG4QOALTcA3gSQ84xbHZGiDoIEQx5CQ6Z3j1Ue1QtqFyTmPe9rb_-T-ZhnnrkF9jWyx9J_6FQUVjZA4uzR_HHn48aIoj3ks2QgxoL05PhlEyv3lNBsmE6W9TfSGO7p0CheRRfE0vt6RYEbjwUoywt9ZL0tBX5BcjumECT1D0qSOFTAfyoSCSfUM3h0x6zLg-Twj2wOVR_YXxLo4WuAKLx_hy7q0daheV2QcSVABokq8C5MykmAVLbxT4HryD2_c2d93mGuS3891oO08gjnvzgor4BTruZ4c3H4irC2q5jcouTQVDmR9CmC62n6GsjgV9folOg2GX6U44F5sTgMHSfQ5zJB_uMtl9P8iLq2-ehgom_eycpHPHuMjKIAWjeIHT260kv7JMcu1HQVL7SFKzbXdvGzVYsUNyysnKE_MVT0DJ1Mwu5C0A8iZCYadvPCtVoN64_b9quaAjG9CsRUCYFBt8HksZL0hFWfIj_ecjGynl5ZBX-4n2HOE1_6AFJvxI5-10GtFKzMjviapnPfdGqd0ZrImX-hVybhItMfx50rdrlQXTsslR_yWl61vUPEuB34o_0mjw4FDf1EKw424PjtdB0aOjVk9xweQrZ02l_iwZUWB-bfYH6Vqzi7HWzdu4hOtpmH-SQ4b3eNYnXoQtV_7xKgXZPq1XhIB4vo4gVUC5JPIBj0ns5443VxKvtu4fF4RIBHk75cnWNO-Q-gsbBbbCa7r7MjPPBQMLEks0AAAxeHHhJFc3lsJk4y6XmRFXmdEElhULMloxbClZzEuSN5ziRk2UTx-OLuPLyIOrEYBtqnhjYwivbZRtnJO4GWoc8a7g0dQRamZpiD0ezpoTO14nmPPXGnka2PhQ3Vx0DKLgfmH8kOdIPrNPk-uZYYZCnV2HTsn5vd5iUj0pT-k0oYPYP6cwsAx5EFaCoj40FUn2IFeft8XuBTCaNp_rTjKzZYVKV-l85Zbo7CNle_ZL-S6mYgaF2_9stoN1X_hvEJvgdlNlCQELCf44CGmbqg-3jStUStnTztwQflrZFLsS8dPVf6Txn233HDOW9HtenxeQt5gIDPqg6d0dEuFi5eblBTZltZBYVbekxW5beGPmQoaOvVT_xY03w-2TmphWcHPpboJrq9-M3XCfjUW5tKViRA9PA5kYRp-0x_W4ehYyfO9_GGnq8tep2M13DkqAG4b5TDCwdWoTVvW_v0yixzGRopTQPz-CwnIevPOLeEoLJk22FlBsaOGRZ1Io-R4y0UsH2l7DfpFzgZEqOsfhI4AB70gKps11N1wCdpiUS4NYLnGeedOkIFrdtwhj1ZITKeU0nq-fOClsizVlsJmr-Az9FkdVqhelawNIwe4YMC-2B_Xgtw4ASVAjiaC-a" nonce="5884e81f3a3f8a2e13203e46f72ba930" charset="UTF-8"></script></head>
 <body>
+<!-- body — всё, что видно на странице -->
 
-    <!-- ШАПКА САЙТА -->
+    <!-- ШАПКА САЙТА. <header> — смысловой тег: "это верх страницы" -->
     <header class="site-header">
-        <div class="logo">
-            <h1>GameHistory</h1>
-        </div>
-        <nav class="main-nav">
+        <a class="logo" href="index.html">GameHistory</a>
+        <nav class="main-nav"> <!-- nav = навигация -->
             <ul>
-                <li><a href="index.html">Главная</a></li>
+                <li><a href="index.html" aria-current="page">Главная</a></li>
                 <li><a href="history.html">История игр</a></li>
                 <li><a href="games.html">Знаковые игры</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- ГЛАВНЫЙ БАННЕР (HERO) -->
+    <!-- ГЛАВНЫЙ БАННЕР. Единственный <h1> на странице — главный заголовок -->
     <section class="hero">
         <div class="hero-content">
-            <h2>История компьютерных игр</h2>
+            <div class="hero-icon">🕹️</div>
+            <h1>История компьютерных игр</h1>
             <p>От первых аркад до современных игровых миров</p>
-            <a href="history.html" class="btn">Узнать больше</a>
+            <div class="hero-buttons">
+                <a href="history.html" class="btn">Узнать больше</a>
+                <a href="games.html" class="btn btn-ghost">Смотреть игры</a>
+            </div>
         </div>
     </section>
+
     <!-- О САЙТЕ -->
     <section class="about-section">
         <div class="container">
             <h2>О сайте</h2>
-            <p>Видеоигры — это не просто развлечение, это целая культура и искусство, которые прошли огромный путь от простых черно-белых точек до фотореалистичных миров с глубоким сюжетом. Наш сайт создан для того, чтобы показать, как менялась индустрия, какие технологии появлялись и какие игры становились легендами.</p>
+            <p>Видеоигры — это не просто развлечение, а целая культура и искусство. Они прошли путь от чёрно-белых точек на экране до фотореалистичных миров с глубоким сюжетом.</p>
+            <p>Этот сайт показывает, как менялась индустрия, какие технологии появлялись и какие игры становились легендами. Начните с истории по десятилетиям или сразу посмотрите знаковые игры.</p>
         </div>
     </section>
 
-    <!-- ЭПОХИ РАЗВИТИЯ -->
+    <!-- ЭПОХИ: каждая карточка — ссылка на нужное место в history.html -->
     <section class="eras-section">
         <div class="container">
             <h2>Основные эпохи развития</h2>
             <div class="eras-grid">
-                <div class="era-card">
+                <a class="era-card" href="history.html#y1970">
+                    <span class="era-icon">🏓</span>
                     <h3>1970-е</h3>
-                    <p>Зарождение индустрии. Появление первых аркадных автоматов.</p>
-                </div>
-                <div class="era-card">
+                    <p>Зарождение индустрии. Первые аркадные автоматы и домашние консоли.</p>
+                </a>
+                <a class="era-card" href="history.html#y1980">
+                    <span class="era-icon">👾</span>
                     <h3>1980-е</h3>
-                    <p>Золотой век аркад. Домашние консоли (Nintendo) выходят на первый план. Рождение Pac-Man.</p>
-                </div>
-                <div class="era-card">
+                    <p>Золотой век аркад. Pac-Man, Tetris и Nintendo выходят на первый план.</p>
+                </a>
+                <a class="era-card" href="history.html#y1990">
+                    <span class="era-icon">🧊</span>
                     <h3>1990-е</h3>
-                    <p>Эра 3D-графики. Переход от 2D к трехмерным мирам.</p>
-                </div>
-                <div class="era-card">
+                    <p>Эра 3D-графики. Переход от плоских картинок к трёхмерным мирам.</p>
+                </a>
+                <a class="era-card" href="history.html#y2000">
+                    <span class="era-icon">🌐</span>
                     <h3>2000-е</h3>
-                    <p>Развитие онлайн-игр, массовых многопользовательских миров.</p>
-                </div>
+                    <p>Онлайн-игры, Steam и массовые многопользовательские миры.</p>
+                </a>
+                <a class="era-card" href="history.html#y2010">
+                    <span class="era-icon">🥽</span>
+                    <h3>2010-е — 2020-е</h3>
+                    <p>Инди-игры, VR, мобильный гейминг и облачные сервисы.</p>
+                </a>
             </div>
         </div>
     </section>
-        <!-- ПОДВАЛ САЙТА -->
+
+    <!-- С ЧЕГО НАЧАТЬ -->
+    <section class="links-section">
+        <div class="container">
+            <h2>С чего начать?</h2>
+            <div class="links-grid">
+                <a class="link-card" href="history.html">
+                    <h3>История игр</h3>
+                    <p>Пять периодов с главными событиями, консолями и интересными фактами.</p>
+                </a>
+                <a class="link-card" href="games.html">
+                    <h3>Знаковые игры</h3>
+                    <p>Девять игр, которые изменили индустрию: от Pong до The Witcher 3.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ САЙТА -->
     <footer class="site-footer">
         <div class="footer-content">
             <p>&copy; 2026 GameHistory. Учебный проект.</p>
@@ -73,6 +112,6 @@
             </ul>
         </div>
     </footer>
+
 </body>
 </html>
-
